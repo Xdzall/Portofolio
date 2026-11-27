@@ -12,7 +12,7 @@ import {
 // (or without) JavaScript. React replaces the static markup when it mounts.
 
 const SITE = "https://portofolio.mghazali.my.id";
-const OG_IMAGE = `${SITE}/og-image.png`;
+const OG_IMAGE = `${SITE}/og-image.png?v=2`;
 const output = new URL("../dist/", import.meta.url);
 
 const esc = (value) =>
